@@ -30,4 +30,4 @@ This module is for educational purposes only. All company names, logos, and exam
 
 ## Author
 
-Ko-dron — CodeAlpha Cybersecurity Internship, 2026.
+Stanley Ansong — CodeAlpha Cybersecurity Internship, 2026.
